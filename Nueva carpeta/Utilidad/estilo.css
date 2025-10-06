@@ -1,0 +1,22 @@
+h1,i,u,s,b {
+    color:rgb(0, 0, 0);
+    font-size: 40px;
+    text-align: center;
+    }
+
+    p {
+        margin-left: 10%;
+        margin-right: 10%;
+    }
+
+.destacado{
+    background-color: yellow;
+    font-style:italic;
+    padding: 10px;
+}
+
+#codigo {
+    font-size: 2.5em;
+    color: darkblue;
+    border: 1px solid black;
+}
